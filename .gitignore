@@ -61,3 +61,6 @@ Thumbs.db
 # IDE
 .vscode/
 .idea/
+
+# WiFi-CSI firmware (belongs to WiFi-CSI-Indoor-Localization-System repo)
+firmware/esp32-csi-node/
