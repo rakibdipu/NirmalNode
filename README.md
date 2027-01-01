@@ -195,18 +195,21 @@ model.partial_fit(X_live, y_live)  # Updates in real-time, every reading!
 
 ## 📄 Research & Documentation
 
+- 📑 **Published Review Paper (JCSTE 2026):** *IoT and AI-Based Air Quality Monitoring, Prediction, and Localized Purification Systems in Developing Countries: A Review (2018–2026)* — *Journal of Computer Science and Technological Enquiry (JCSTE)*, Volume 2, Issue 2 (2026) · [Read Published Paper](https://journals.noesispub.com/index.php/jcste/article/view/172)
 - 📹 **Demo Video:** [youtu.be/-UmP3GxATWU](https://youtu.be/-UmP3GxATWU)
 - 📊 **Dataset:** Bangladesh AQI Hourly Data 2000–2025 (Mendeley)
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 Authors & Supervision
 
-**Rakib**  
+- **MD Rakib Hassan Dipu** — [@rakibdipu](https://github.com/rakibdipu)
+- **Aar Raisatunnesa Hridika** (Co-Author) — [@aar-raisatunnesa-hridika](https://github.com/aar-raisatunnesa-hridika)
+- **Supervisor:** Md. Ashiqussalehin (Capstone Project Supervisor)
+
 🎓 Department of Internet of Things and Robotics Engineering (IRE)  
 🏛️ University of Frontier Technology, Bangladesh (UFTB)  
-📌 Capstone Project  
-🐙 GitHub: [@rakibdipu](https://github.com/rakibdipu)
+📌 Capstone Project
 
 ---
 

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this research or repository, please cite the JCSTE 2026 review paper below."
+title: "IoT and AI-Based Air Quality Monitoring, Prediction, and Localized Purification Systems in Developing Countries: A Review (2018-2026)"
+authors:
+  - family-names: "Dipu"
+    given-names: "MD Rakib Hassan"
+  - family-names: "Hridika"
+    given-names: "Aar Raisatunnesa"
+type: article
+journal: "Journal of Computer Science and Technological Enquiry (JCSTE)"
+volume: 2
+issue: 2
+year: 2026
+url: "https://journals.noesispub.com/index.php/jcste/article/view/172"
+repository-code: "https://github.com/rakibdipu/NirmalNode"
+license: "MIT"
